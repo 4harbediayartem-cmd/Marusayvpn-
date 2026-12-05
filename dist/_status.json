@@ -1,0 +1,27 @@
+{
+ "version": "github · 2026-12-05 17:15 UTC",
+ "startedAt": "2026-12-05T17:45:20.969Z",
+ "sources": {
+  "s2": {
+   "name": "raw.githubusercontent.com",
+   "ok": true,
+   "items": 13,
+   "format": "ссылки",
+   "ua": "v2rayNG/1.10.5"
+  }
+ },
+ "configs": {
+  "🇩🇪Германия": "подходящих серверов не найдено"
+ },
+ "finishedAt": "2026-12-05T17:45:21.207Z",
+ "durationSec": 0.2,
+ "users": [
+  {
+   "name": "2355533",
+   "token": "829d4bab125bd5e50818dc4ce01b900a",
+   "expires": "2222-02-22",
+   "blocked": false,
+   "expired": false
+  }
+ ]
+}
