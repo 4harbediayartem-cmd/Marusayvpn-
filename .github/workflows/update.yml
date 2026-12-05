@@ -1,0 +1,26 @@
+# Автообновление подписки: проверяет источники и пересобирает файлы в dist/ по расписанию.
+# Можно также запустить вручную — вкладка Actions в репозитории → этот workflow → Run workflow.
+name: Обновление подписки
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # раз в 6 часов; поменяйте здесь же, если нужно чаще/реже
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Собрать подписку
+        run: node build.mjs
+      - name: Сохранить изменения
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist
+          git diff --cached --quiet || git commit -m "Автообновление подписки"
+          git push
