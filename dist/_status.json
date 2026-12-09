@@ -1,11 +1,11 @@
 {
  "version": "github · 2026-12-05 17:15 UTC",
- "startedAt": "2026-12-08T17:57:40.177Z",
+ "startedAt": "2026-12-09T03:36:27.686Z",
  "sources": {
   "s2": {
    "name": "raw.githubusercontent.com",
    "ok": true,
-   "items": 13,
+   "items": 12,
    "format": "ссылки",
    "ua": "v2rayNG/1.10.5"
   }
@@ -13,7 +13,7 @@
  "configs": {
   "🇩🇪Германия": "подходящих серверов не найдено"
  },
- "finishedAt": "2026-12-08T17:57:40.304Z",
+ "finishedAt": "2026-12-09T03:36:27.820Z",
  "durationSec": 0.1,
  "users": [
   {
